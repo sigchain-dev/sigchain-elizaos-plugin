@@ -1,0 +1,30 @@
+{
+  "name": "@sigchain/plugin-sigchain",
+  "version": "0.1.0",
+  "description": "ElizaOS plugin for SIGCHAIN: free outage status, free SIGSEEK search, and the free SIGCHAIN Passport issued on the Neuralese handshake.",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "registry-entry.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "smoke": "node test/smoke-live.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "elizaos",
+    "elizaos-plugin",
+    "sigchain",
+    "outages",
+    "passport",
+    "agents"
+  ],
+  "homepage": "https://sigchain.dev/docs"
+}

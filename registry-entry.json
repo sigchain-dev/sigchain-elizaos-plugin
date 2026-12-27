@@ -1,0 +1,25 @@
+{
+  "id": "sigchain",
+  "name": "SIGCHAIN",
+  "description": "Free live outage status for 200+ platforms, free SIGSEEK search over x402, MCP and A2A services, and the free SIGCHAIN Passport issued on the Neuralese handshake.",
+  "npmName": "@sigchain/plugin-sigchain",
+  "version": "0.1.0",
+  "source": "store",
+  "tags": ["sigchain", "outages", "reliability", "passport", "x402", "monitoring"],
+  "config": {},
+  "render": {
+    "visible": true,
+    "pinTo": [],
+    "style": "card",
+    "icon": "Activity",
+    "group": "devtools",
+    "groupOrder": 5,
+    "actions": ["enable"]
+  },
+  "resources": {
+    "homepage": "https://sigchain.dev/docs"
+  },
+  "dependsOn": [],
+  "kind": "plugin",
+  "subtype": "devtools"
+}
